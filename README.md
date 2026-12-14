@@ -1,11 +1,10 @@
+# Ezaþy
 
-# Ozaþy
-
-Ozaþy is an engineered language based on a semantic phoneme system. Each consonant represents a fundamental semantic concept, while vowels determine lexical categories and specify semantic roles.
+Ezaþy is an engineered language based on a semantic phoneme system. Each consonant represents a fundamental semantic concept, while vowels determine lexical categories and specify semantic roles.
 
 ## Phonological System
 
-Ozaþy has six vowels and twenty-five consonants.
+Ezaþy has six vowels and twenty-five consonants.
 
 ### Vowels
 
@@ -114,6 +113,6 @@ The apostrophe alone (`'`) marks the end of a sentence.
 
 ## Modification and Compounding
 
-Ozaþy generally uses post-modification: the modified element precedes the modifier.
+Ezaþy generally uses post-modification: the modified element precedes the modifier.
 
 This principle also applies to compounds. A modifying word is directly attached to the end of the word it modifies, without an additional affix or marker.
