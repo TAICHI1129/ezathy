@@ -1,5 +1,4 @@
-
-name: Build Ozaþy Dictionary
+name: Build Ezaþy Dictionary
 
 on:
   push:
