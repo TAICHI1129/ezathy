@@ -1,3 +1,6 @@
 aza [x1] is language / language
 aþy [x1] is good / good
 aþe [x1] is bad / bad
+ipa first person pro-argument (Used only as an argument)
+ira second person pro-argument (Used only as an argument)
+ima Third person pro-argument (Used only as an argument)
