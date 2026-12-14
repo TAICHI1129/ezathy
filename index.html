@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fa">
+  <title>Ozaþy</title>
+  <style>
+    :root {
+      --primary: #294c70;
+      --primary-dark: #1c354f;
+      --background: #f5f7fa;
+      --surface: #ffffff;
+      --text: #263445;
+      --muted: #667789;
+      --border: #dce3eb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    header {
+      padding: 90px 20px 75px;
+      text-align: center;
+      background: var(--primary-dark);
+      color: white;
+    }
+
+    header h1 {
+      font-size: clamp(3rem, 9vw, 5rem);
+      font-weight: normal;
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-family: Arial, sans-serif;
+      color: #d7e2ed;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 55px 22px 70px;
+    }
+
+    section {
+      margin-bottom: 45px;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.65rem;
+      font-weight: normal;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      margin-bottom: 15px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .feature {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .feature h3 {
+      color: var(--primary);
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .feature p {
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .navigation {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .navigation a {
+      flex: 1;
+      min-width: 180px;
+      display: block;
+      text-align: center;
+      padding: 15px 22px;
+      border-radius: 6px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .navigation a:hover {
+      background: var(--primary-dark);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 500px) {
+      header {
+        padding: 65px 15px 55px;
+      }
+
+      main {
+        padding-top: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ozaþy</h1>
+    <p>An Engineered Language Based on Semantic Phonemes</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Introduction</h2>
+      <p>
+        Ozaþy is an engineered language based on a semantic phoneme system.
+        Each consonant represents a fundamental semantic concept, while
+        vowels determine lexical categories and specify semantic roles.
+      </p>
+      <p>
+        Its structure is designed around a systematic relationship between
+        sounds and meanings, allowing words to be constructed from
+        combinations of semantic elements.
+      </p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Semantic Consonants</h3>
+          <p>
+            Each of the 25 consonants represents a fundamental semantic concept.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Functional Vowels</h3>
+          <p>
+            Six vowels determine lexical categories and semantic roles.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Regular Word Structure</h3>
+          <p>
+            Words follow a consistent vowel-consonant pattern.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Post-modification</h3>
+          <p>
+            Modifiers follow the elements they modify, including in compounds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Explore Ozaþy</h2>
+      <p>
+        Learn about the language's grammatical rules and vocabulary.
+      </p>
+
+      <div class="navigation">
+        <a href="grammar.html">Grammar</a>
+        <a href="dict.html">Dictionary</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Ozaþy
+  </footer>
+
+</body>
+</html>
