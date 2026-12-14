@@ -1,4 +1,3 @@
-
 import json
 from pathlib import Path
 
@@ -73,7 +72,7 @@ def generate_html(entries):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f5f7fa">
-<title>Ozaþy Dictionary</title>
+<title>Ezaþy Dictionary</title>
 
 <style>
 :root {
@@ -227,7 +226,7 @@ footer {
 <body>
 
 <header>
-    <h1>Ozaþy Dictionary</h1>
+    <h1>Ezaþy Dictionary</h1>
     <p>English Dictionary</p>
 </header>
 
@@ -263,7 +262,7 @@ footer {
 </main>
 
 <footer>
-    <p>Ozaþy Dictionary</p>
+    <p>Ezaþy Dictionary</p>
 </footer>
 
 <script id="dictionary-data" type="application/json">
