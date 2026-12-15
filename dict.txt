@@ -4,3 +4,6 @@ aþe [x1] is bad / bad
 ipa First person pro-argument (used only as an argument)
 ira Second person pro-argument (used only as an argument)
 ima Third person pro-argument (used only as an argument)
+aðy [x1] is pleasant emotion / pleasant emotion
+aðe [x1] is unpleasant emotion / unpleasant emotion
+aða [x1] is emotion / emotion
