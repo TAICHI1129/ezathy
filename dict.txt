@@ -31,4 +31,5 @@ atagaty [x1] raised to the power of [x2] is [x3] / exponentiation
 utagatyjaba hundred
 aṣava [x1] is [x2] hour / hour
 aṣawo [x1] is [x2] day / day
-gapa [x1] is born / birth
+aga [x1] is born / birth
+aniba [x1] live / life
