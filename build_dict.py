@@ -15,6 +15,18 @@ PARTS_OF_SPEECH = {
     "y": "Structural word",
 }
 
+# Ezaþy alphabetical order
+ALPHABET = "abcdefghijklmnopqrstuvwxyzṣṭẓþð"
+SORT_ORDER = {char: index for index, char in enumerate(ALPHABET)}
+
+
+def sort_key(word):
+    return tuple(
+        SORT_ORDER.get(char.lower(), len(SORT_ORDER))
+        for char in word
+    )
+
+
 def load_dictionary():
     entries = []
 
@@ -47,6 +59,18 @@ def load_dictionary():
             "translation": translation,
             "partOfSpeech": PARTS_OF_SPEECH[initial_vowel],
         })
+
+    # Sort entries alphabetically
+    entries.sort(key=lambda entry: sort_key(entry["word"]))
+
+    # Rewrite dict.txt in alphabetical order
+    SOURCE.write_text(
+        "\n".join(
+            f'{entry["word"]} {entry["translation"]}'
+            for entry in entries
+        ) + ("\n" if entries else ""),
+        encoding="utf-8"
+    )
 
     return entries
 
