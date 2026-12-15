@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f7fa">
+
+<title>Ezaþy Language Guidelines</title>
+
+<style>
+
+:root {
+--primary: #243b53;
+--accent: #527da8;
+--background: #f5f7fa;
+--surface: #ffffff;
+--text: #263238;
+--muted: #667788;
+--border: #dce3ea;
+--code: #edf2f7;
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+background: var(--background);
+color: var(--text);
+font-family: Georgia, "Times New Roman", serif;
+line-height: 1.75;
+}
+
+header {
+background: var(--primary);
+color: white;
+padding: 64px 24px 52px;
+text-align: center;
+}
+
+header h1 {
+font-size: clamp(2.2rem, 6vw, 3.5rem);
+letter-spacing: 0.04em;
+margin-bottom: 8px;
+}
+
+header p {
+color: #d6e1eb;
+font-family: Arial, sans-serif;
+font-size: 0.95rem;
+}
+
+nav {
+background: var(--surface);
+border-bottom: 1px solid var(--border);
+padding: 18px 24px;
+}
+
+nav ul {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 10px 24px;
+list-style: none;
+max-width: 1000px;
+margin: auto;
+}
+
+nav a {
+color: var(--primary);
+font-family: Arial, sans-serif;
+font-size: 0.9rem;
+text-decoration: none;
+}
+
+nav a:hover {
+color: var(--accent);
+text-decoration: underline;
+}
+
+main {
+max-width: 900px;
+margin: 42px auto;
+padding: 0 24px;
+}
+
+section {
+background: var(--surface);
+border: 1px solid var(--border);
+border-radius: 10px;
+margin-bottom: 28px;
+padding: 32px;
+}
+
+h2 {
+color: var(--primary);
+font-size: 1.65rem;
+margin-bottom: 20px;
+padding-bottom: 10px;
+border-bottom: 2px solid var(--border);
+}
+
+h3 {
+color: var(--primary);
+font-size: 1.15rem;
+margin: 26px 0 12px;
+}
+
+p {
+margin: 12px 0;
+}
+
+ul, ol {
+margin: 12px 0 12px 24px;
+}
+
+li {
+margin: 6px 0;
+}
+
+table {
+border-collapse: collapse;
+margin: 18px 0;
+width: 100%;
+}
+
+th, td {
+border: 1px solid var(--border);
+padding: 11px 14px;
+text-align: left;
+vertical-align: top;
+}
+
+th {
+background: #edf2f7;
+color: var(--primary);
+font-weight: bold;
+}
+
+code {
+background: var(--code);
+border-radius: 4px;
+color: #243b53;
+font-family: "Courier New", monospace;
+padding: 2px 5px;
+}
+
+.formula {
+background: #edf2f7;
+border-left: 4px solid var(--accent);
+border-radius: 4px;
+font-family: "Courier New", monospace;
+font-size: 1.1rem;
+margin: 18px 0;
+overflow-wrap: anywhere;
+padding: 16px 20px;
+}
+
+.note {
+background: #f0f4f8;
+border-radius: 6px;
+color: #425466;
+margin: 18px 0;
+padding: 14px 18px;
+}
+
+footer {
+color: var(--muted);
+font-family: Arial, sans-serif;
+font-size: 0.85rem;
+padding: 30px 20px;
+text-align: center;
+}
+
+@media (max-width: 600px) {
+
+header {
+padding: 48px 18px;
+}
+
+main {
+margin: 24px auto;
+padding: 0 14px;
+}
+
+section {
+padding: 22px 18px;
+}
+
+table {
+font-size: 0.9rem;
+}
+
+th, td {
+padding: 8px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Ezaþy</h1>
+<p>Language Guidelines</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#overview">Overview</a></li>
+<li><a href="#greetings">Greetings</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section id="overview">
+
+<h2>1. Overview</h2>
+
+<p>
+This document describes customary expressions and
+conventions used in Ezaþy.
+</p>
+
+<p>
+Unlike the grammar, these guidelines do not establish
+mandatory linguistic rules. They introduce expressions
+that are conventionally used in particular situations
+and provide examples of customary language usage.
+</p>
+
+<div class="note">
+The expressions presented here are customary rather
+than compulsory. Other grammatically valid expressions
+may also be used.
+</div>
+
+</section>
+
+<section id="greetings">
+
+<h2>2. Greetings</h2>
+
+<p>
+The following expressions are used as greetings
+in everyday communication.
+</p>
+
+<h3>2.1. Standard Greeting</h3>
+
+<div class="formula">
+'o aniba ira isoba aṣawo iþu aþy '
+</div>
+
+<p><strong>Idiomatic meaning:</strong> Hello.</p>
+
+<p><strong>Literal meaning:</strong> Live a good day.</p>
+
+<p><strong>Pronunciation:</strong></p>
+
+<div class="formula">
+/xoː aniːba iːra isoːba aʃaːwo iːθu aːθy x/
+</div>
+
+<h3>2.2. Casual Greeting</h3>
+
+<div class="formula">
+'y aṣawo iþu aþy '
+</div>
+
+<p><strong>Idiomatic meaning:</strong> Hi.</p>
+
+<p><strong>Literal meaning:</strong> A good day.</p>
+
+</section>
+
+</main>
+
+<footer>
+Ezaþy Language Guidelines
+</footer>
+
+</body>
+</html>
