@@ -22,7 +22,8 @@ uga seven
 uha eight
 uia nine
 uja ten
-atava the sum of [x1] and [x2] / addition
-ataga the product of [x1] and [x2] / multiplication
-ataha the difference between [x1] and [x2] / subtraction
-ataṭa the quotient of [x1] and [x2] / division
+atava the sum of [x1] and [x2] is [x3] / addition
+ataga the product of [x1] and [x2] is [x3] / multiplication
+ataha the difference between [x1] and [x2] is [x3] / subtraction
+ataṭa the quotient of [x1] and [x2] is [x3] / division
+iba something, anything (used only as an argument)
