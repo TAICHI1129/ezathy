@@ -27,3 +27,5 @@ ataga the product of [x1] and [x2] is [x3] / multiplication
 ataha the difference between [x1] and [x2] is [x3] / subtraction
 ataṭa the quotient of [x1] and [x2] is [x3] / division
 iba something, anything (used only as an argument)
+atagaty [x1] raised to the power of [x2] is [x3] / exponentiation
+utagatyjaba hundred
