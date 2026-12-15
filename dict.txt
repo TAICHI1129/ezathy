@@ -12,3 +12,17 @@ aty [x1] is many / many
 ate [x1] is few / few
 aṣatu [x1] is [x2] second / second
 aṣatuty [x1] is [x2] minute / minute
+uaa one
+uba two
+uca three
+uda four
+uea five
+ufa six
+uga seven
+uha eight
+uia nine
+uja ten
+atava the sum of [x1] and [x2] / addition
+ataga the product of [x1] and [x2] / multiplication
+ataha the difference between [x1] and [x2] / subtraction
+ataṭa the quotient of [x1] and [x2] / division
