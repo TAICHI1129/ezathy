@@ -7,3 +7,8 @@ ima Third person pro-argument (used only as an argument)
 aðy [x1] is pleasant emotion / pleasant emotion
 aðe [x1] is unpleasant emotion / unpleasant emotion
 aða [x1] is emotion / emotion
+aṣa [x1] is time / time
+aty [x1] is many / many
+ate [x1] is few / few
+aṣatu [x1] is [x2] second / second
+aṣatuty [x1] is [x2] minute / minute
