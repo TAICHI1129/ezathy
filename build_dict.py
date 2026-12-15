@@ -1,4 +1,5 @@
 import json
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -17,12 +18,17 @@ PARTS_OF_SPEECH = {
 
 # Ezaþy alphabetical order
 ALPHABET = "abcdefghijklmnopqrstuvwxyzṣṭẓþð"
-SORT_ORDER = {char: index for index, char in enumerate(ALPHABET)}
+SORT_ORDER = {
+    char: index
+    for index, char in enumerate(ALPHABET)
+}
 
 
 def sort_key(word):
+    word = unicodedata.normalize("NFC", word).casefold()
+
     return tuple(
-        SORT_ORDER.get(char.lower(), len(SORT_ORDER))
+        SORT_ORDER.get(char, len(ALPHABET) + ord(char))
         for char in word
     )
 
@@ -61,7 +67,9 @@ def load_dictionary():
         })
 
     # Sort entries alphabetically
-    entries.sort(key=lambda entry: sort_key(entry["word"]))
+    entries.sort(
+        key=lambda entry: sort_key(entry["word"])
+    )
 
     # Rewrite dict.txt in alphabetical order
     SOURCE.write_text(
