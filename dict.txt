@@ -1,17 +1,28 @@
-aza [x1] is language / language
-aþy [x1] is good / good
-aþe [x1] is bad / bad
-ipa First person pro-argument (used only as an argument)
-ira Second person pro-argument (used only as an argument)
-ima Third person pro-argument (used only as an argument)
-aðy [x1] is pleasant emotion / pleasant emotion
-aðe [x1] is unpleasant emotion / unpleasant emotion
-aða [x1] is emotion / emotion
-aṣa [x1] is time / time
-aty [x1] is many / many
+aga [x1] is born / birth
+aniba [x1] live / life
+ataga the product of [x1] and [x2] is [x3] / multiplication
+atagaty [x1] raised to the power of [x2] is [x3] / exponentiation
+ataha the difference between [x1] and [x2] is [x3] / subtraction
+atava the sum of [x1] and [x2] is [x3] / addition
+ataṭa the quotient of [x1] and [x2] is [x3] / division
 ate [x1] is few / few
+aty [x1] is many / many
+aza [x1] is language / language
+aṣa [x1] is time / time
 aṣatu [x1] is [x2] second / second
 aṣatuty [x1] is [x2] minute / minute
+aṣava [x1] is [x2] hour / hour
+aṣawo [x1] is [x2] day / day
+aþe [x1] is bad / bad
+aþy [x1] is good / good
+aða [x1] is emotion / emotion
+aðe [x1] is unpleasant emotion / unpleasant emotion
+aðy [x1] is pleasant emotion / pleasant emotion
+iba something, anything (used only as an argument)
+ima Third person pro-argument (used only as an argument)
+ipa First person pro-argument (used only as an argument)
+ira Second person pro-argument (used only as an argument)
+isoba in, at, within
 uaa one
 uba two
 uca three
@@ -22,15 +33,4 @@ uga seven
 uha eight
 uia nine
 uja ten
-atava the sum of [x1] and [x2] is [x3] / addition
-ataga the product of [x1] and [x2] is [x3] / multiplication
-ataha the difference between [x1] and [x2] is [x3] / subtraction
-ataṭa the quotient of [x1] and [x2] is [x3] / division
-iba something, anything (used only as an argument)
-atagaty [x1] raised to the power of [x2] is [x3] / exponentiation
 utagatyjaba hundred
-aṣava [x1] is [x2] hour / hour
-aṣawo [x1] is [x2] day / day
-aga [x1] is born / birth
-aniba [x1] live / life
-isoba in, at, within
