@@ -24,7 +24,8 @@ The expressions presented here are customary rather than compulsory. Other gramm
 
 **Expression:**
 
-'y aṣawo iþu aþy '
+'y aṣawoþy '
 
 - **Idiomatic meaning:** Hi.
 - **Literal meaning:** A good day.
+- **Pronunciation:** /xyː aʃawoːθy x/
