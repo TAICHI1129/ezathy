@@ -39,3 +39,5 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
+aqi [x1] think [x2] / thinking
+azi [x1] speak [x2] / speaking
