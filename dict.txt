@@ -1,5 +1,5 @@
 aga [x1] is born / birth
-agy x1 die / death
+agy [x1] die / death
 aniba [x1] live / life
 ataga the product of [x1] and [x2] is [x3] / multiplication
 atagaty [x1] raised to the power of [x2] is [x3] / exponentiation
