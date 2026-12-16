@@ -44,3 +44,4 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
+asata area of [x1] / area
