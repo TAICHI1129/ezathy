@@ -3,6 +3,7 @@ agy [x1] die / death
 aniba [x1] live / life
 anife [x1] sleep / sleep
 anivama [x1] eat [x2] / eating
+aqi [x1] think [x2] / thinking
 ataga the product of [x1] and [x2] is [x3] / multiplication
 atagaty [x1] raised to the power of [x2] is [x3] / exponentiation
 ataha the difference between [x1] and [x2] is [x3] / subtraction
@@ -12,6 +13,7 @@ ate [x1] is few / few
 aty [x1] is many / many
 aza [x1] is language / language
 azaqa language of thought
+azi [x1] speak [x2] / speaking
 aṣa [x1] is time / time
 aṣatu [x1] is [x2] second / second
 aṣatuty [x1] is [x2] minute / minute
@@ -39,5 +41,3 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
-aqi [x1] think [x2] / thinking
-azi [x1] speak [x2] / speaking
