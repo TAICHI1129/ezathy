@@ -7,7 +7,7 @@ aniba [x1] live / life
 anife [x1] sleep / sleep
 anivama [x1] eat [x2] / eating
 aqi [x1] think [x2] / thinking
-asata area of [x1] / area
+atasa area of [x1] / area
 ataga the product of [x1] and [x2] is [x3] / multiplication
 atagaty [x1] raised to the power of [x2] is [x3] / exponentiation
 ataha the difference between [x1] and [x2] is [x3] / subtraction
@@ -45,3 +45,4 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
+atarasa distance of [x1] / distance
