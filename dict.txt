@@ -1,5 +1,8 @@
+adajaty [x1] is electromagnetic wave / electromagnetic wave
+adajatyfa [x1] is visible light / visible light
 aga [x1] is born / birth
 agy [x1] die / death
+ajata the speed of [x1] / speed
 aniba [x1] live / life
 anife [x1] sleep / sleep
 anivama [x1] eat [x2] / eating
@@ -41,6 +44,3 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
-ajata the speed of [x1] / speed
-adajaty [x1] is electromagnetic wave / electromagnetic wave
-adajatyfa [x1] is visible light / visible light
