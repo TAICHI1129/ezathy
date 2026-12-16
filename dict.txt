@@ -37,3 +37,5 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
+anivama [x1] eat [x2] / eating
+anife [x1] is sleeping / sleep
