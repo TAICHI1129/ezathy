@@ -47,3 +47,8 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
+etokijo Tokyo
+enewjork New york
+elondon London
+eparis Paris
+eseoul Seoul
