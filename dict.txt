@@ -30,6 +30,11 @@ aða [x1] is emotion / emotion
 aðe [x1] is unpleasant emotion / unpleasant emotion
 aðy [x1] is pleasant emotion / pleasant emotion
 aðyfu [x1] is happy / happiness
+elondon London
+enewjork New york
+eparis Paris
+eseoul Seoul
+etokijo Tokyo
 iba something, anything (used only as an argument)
 ima Third person pro-argument (used only as an argument)
 ipa First person pro-argument (used only as an argument)
@@ -47,8 +52,3 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
-etokijo Tokyo
-enewjork New york
-elondon London
-eparis Paris
-eseoul Seoul
