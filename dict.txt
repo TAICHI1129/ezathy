@@ -18,6 +18,8 @@ ate [x1] is few / few
 aty [x1] is many / many
 aza [x1] is language / language
 azaqa language of thought
+azata [x1] is [x2] word / word
+azataty [x1] is [x2] sentence / sentence
 azi [x1] speak [x2] / speaking
 aṣa [x1] is time / time
 aṣatu [x1] is [x2] second / second
@@ -52,6 +54,4 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
-azata [x1] is [x2] word / word
-azataty [x1] is [x2] sentence / sentence
 yzataty quotation particle (enclose the quoted text in this word)
