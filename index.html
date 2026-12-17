@@ -4,687 +4,220 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f5f7fa">
-  <title>Ezaþy Grammar</title>
+  <meta name="google-site-verification" content="xuxo9qsuX0v2GvpMRztJo45aMIvq_KEnQw9gE-dHt1Q" />
+  <title>Ezaþy</title>
   <style>
     :root {
-      --primary: #243b53;
-      --accent: #527da8;
+      --primary: #294c70;
+      --primary-dark: #1c354f;
       --background: #f5f7fa;
       --surface: #ffffff;
-      --text: #263238;
-      --muted: #667788;
-      --border: #dce3ea;
-      --code: #edf2f7;
+      --text: #263445;
+      --muted: #667789;
+      --border: #dce3eb;
     }
+
     * {
-      box-sizing: border-box;
       margin: 0;
       padding: 0;
+      box-sizing: border-box;
     }
 
     body {
+      font-family: Georgia, "Times New Roman", serif;
       background: var(--background);
       color: var(--text);
-      font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.75;
+      line-height: 1.8;
     }
 
     header {
-      background: var(--primary);
-      color: white;
-      padding: 64px 24px 52px;
+      padding: 90px 20px 75px;
       text-align: center;
+      background: var(--primary-dark);
+      color: white;
     }
 
     header h1 {
-      font-size: clamp(2.2rem, 6vw, 3.5rem);
-      letter-spacing: 0.04em;
-      margin-bottom: 8px;
+      font-size: clamp(3rem, 9vw, 5rem);
+      font-weight: normal;
+      letter-spacing: 0.08em;
+      margin-bottom: 12px;
     }
 
     header p {
-      color: #d6e1eb;
       font-family: Arial, sans-serif;
-      font-size: 0.95rem;
-    }
-
-    nav {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 18px 24px;
-    }
-
-    nav ul {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px 24px;
-      list-style: none;
-      max-width: 1000px;
-      margin: auto;
-    }
-
-    nav a {
-      color: var(--primary);
-      font-family: Arial, sans-serif;
-      font-size: 0.9rem;
-      text-decoration: none;
-    }
-
-    nav a:hover {
-      color: var(--accent);
-      text-decoration: underline;
+      color: #d7e2ed;
+      font-size: 1rem;
+      letter-spacing: 0.08em;
     }
 
     main {
-      max-width: 900px;
-      margin: 42px auto;
-      padding: 0 24px;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 55px 22px 70px;
     }
 
     section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      margin-bottom: 28px;
-      padding: 32px;
+      margin-bottom: 45px;
     }
 
     h2 {
       color: var(--primary);
       font-size: 1.65rem;
-      margin-bottom: 20px;
-      padding-bottom: 10px;
-      border-bottom: 2px solid var(--border);
-    }
-
-    h3 {
-      color: var(--primary);
-      font-size: 1.15rem;
-      margin: 26px 0 12px;
+      font-weight: normal;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
     }
 
     p {
-      margin: 12px 0;
+      margin-bottom: 15px;
     }
 
-    ul, ol {
-      margin: 12px 0 12px 24px;
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 25px;
     }
 
-    li {
-      margin: 6px 0;
-    }
-
-    table {
-      border-collapse: collapse;
-      margin: 18px 0;
-      width: 100%;
-    }
-
-    th, td {
+    .feature {
+      background: var(--surface);
       border: 1px solid var(--border);
-      padding: 11px 14px;
-      text-align: left;
-      vertical-align: top;
+      border-radius: 8px;
+      padding: 20px;
     }
 
-    th {
-      background: #edf2f7;
+    .feature h3 {
       color: var(--primary);
-      font-weight: bold;
-    }
-
-    code {
-      background: var(--code);
-      border-radius: 4px;
-      color: #243b53;
-      font-family: "Courier New", monospace;
-      padding: 2px 5px;
-    }
-
-    .formula {
-      background: #edf2f7;
-      border-left: 4px solid var(--accent);
-      border-radius: 4px;
-      font-family: "Courier New", monospace;
       font-size: 1.1rem;
-      margin: 18px 0;
-      overflow-wrap: anywhere;
-      padding: 16px 20px;
+      margin-bottom: 8px;
     }
 
-    .note {
-      background: #f0f4f8;
+    .feature p {
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .navigation {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .navigation a {
+      flex: 1;
+      min-width: 180px;
+      display: block;
+      text-align: center;
+      padding: 15px 22px;
       border-radius: 6px;
-      color: #425466;
-      margin: 18px 0;
-      padding: 14px 18px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .navigation a:hover {
+      background: var(--primary-dark);
     }
 
     footer {
+      text-align: center;
+      padding: 25px 15px;
       color: var(--muted);
       font-family: Arial, sans-serif;
       font-size: 0.85rem;
-      padding: 30px 20px;
-      text-align: center;
+      border-top: 1px solid var(--border);
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 500px) {
       header {
-        padding: 48px 18px;
+        padding: 65px 15px 55px;
       }
 
       main {
-        margin: 24px auto;
-        padding: 0 14px;
-      }
-
-      section {
-        padding: 22px 18px;
-      }
-
-      table {
-        font-size: 0.9rem;
-      }
-
-      th, td {
-        padding: 8px;
+        padding-top: 40px;
       }
     }
   </style>
 </head>
-
 <body>
-<header>
-  <h1>Ezaþy</h1>
-  <p>Grammar</p>
-</header>
 
-<nav>
-  <ul>
-    <li><a href="#overview">Overview</a></li>
-    <li><a href="#phonology">Phonology</a></li>
-    <li><a href="#word-structure">Word Structure</a></li>
-    <li><a href="#vowels">Vowels</a></li>
-    <li><a href="#consonants">Consonants</a></li>
-    <li><a href="#stress">Stress</a></li>
-    <li><a href="#syntax">Syntax</a></li>
-    <li><a href="#markers">Sentence Markers</a></li>
-    <li><a href="#modification">Modification</a></li>
-  </ul>
-</nav>
-
-<main>
-
-<section id="overview">
-  <h2>1. Overview</h2>
-
-  <p>
-    Ezaþy is an engineered language based on a systematic
-    relationship between phonological elements and semantic
-    concepts.
-  </p>
-
-  <p>
-    Consonants represent fundamental semantic concepts,
-    while vowels determine lexical categories or specify
-    semantic roles.
-  </p>
-
-  <p>
-    The language marks modification with the function word
-    <code>iþu</code>, placed between the modified content
-    word and the modifying content word.
-  </p>
-</section>
-
-<section id="phonology">
-  <h2>2. Phonological System</h2>
-
-  <h3>2.1. Vowels</h3>
-
-  <p>
-    Ezaþy has six vowels.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>IPA</th>
-        <th>Orthography</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>/a/</td><td>a</td></tr>
-      <tr><td>/e/</td><td>e</td></tr>
-      <tr><td>/i/</td><td>i</td></tr>
-      <tr><td>/o/</td><td>o</td></tr>
-      <tr><td>/u/</td><td>u</td></tr>
-      <tr><td>/y/</td><td>y</td></tr>
-    </tbody>
-  </table>
-
-  <h3>2.2. Consonants</h3>
-
-  <p>
-    Ezaþy has twenty-seven consonants.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Orthography</th>
-        <th>IPA</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>b</td><td>/b/</td></tr>
-      <tr><td>c</td><td>/tʃ/</td></tr>
-      <tr><td>ç</td><td>/ç/</td></tr>
-      <tr><td>d</td><td>/d/</td></tr>
-      <tr><td>f</td><td>/f/</td></tr>
-      <tr><td>g</td><td>/g/</td></tr>
-      <tr><td>h</td><td>/h/</td></tr>
-      <tr><td>j</td><td>/j/</td></tr>
-      <tr><td>k</td><td>/k/</td></tr>
-      <tr><td>l</td><td>/l/</td></tr>
-      <tr><td>m</td><td>/m/</td></tr>
-      <tr><td>n</td><td>/n/</td></tr>
-      <tr><td>ñ</td><td>/nʲ/</td></tr>
-      <tr><td>p</td><td>/p/</td></tr>
-      <tr><td>q</td><td>/ʔ/</td><tr>
-      <tr><td>r</td><td>/ɹ/</td></tr>
-      <tr><td>s</td><td>/s/</td></tr>
-      <tr><td>ṣ</td><td>/ʃ/</td></tr>
-      <tr><td>t</td><td>/t/</td></tr>
-      <tr><td>ṭ</td><td>/ts/</td></tr>
-      <tr><td>v</td><td>/v/</td></tr>
-      <tr><td>w</td><td>/w/</td></tr>
-      <tr><td>x</td><td>/dʒ/</td></tr>
-      <tr><td>z</td><td>/z/</td></tr>
-      <tr><td>ẓ</td><td>/ʒ/</td></tr>
-      <tr><td>þ</td><td>/θ/</td></tr>
-      <tr><td>ð</td><td>/ð/</td></tr>
-    </tbody>
-  </table>
-
-  <h3>2.3. The Apostrophe</h3>
-
-  <p>
-    The apostrophe (<code>'</code>) is a grammatical marker.
-    It is not a consonant and does not belong to the lexical
-    phoneme inventory. Its phonetic realization is /x/.
-  </p>
-
-  <h3>2.4. Alphabet Pronunciation</h3>
-
-  <p>
-    When an alphabet letter is pronounced independently,
-    its pronunciation consists of the vowel /a/ before
-    and after the phonetic value of that letter.
-  </p>
-
-  <div class="formula">
-    /a/ + (the phonetic value of the letter) + /a/
-  </div>
-</section>
-
-<section id="word-structure">
-  <h2>3. Word Structure</h2>
-
-  <h3>3.1. Basic Structure</h3>
-
-  <p>
-    The basic structure of a word is:
-  </p>
-
-  <div class="formula">V(CV)*</div>
-
-  <p>
-    A word begins with a vowel and continues with zero or
-    more consonant-vowel sequences.
-  </p>
-
-  <p>
-    The permitted structural patterns include:
-  </p>
-
-  <ul>
-    <li><code>V</code></li>
-    <li><code>VCV</code></li>
-    <li><code>VCVCV</code></li>
-    <li><code>VCVCVCV</code></li>
-  </ul>
-
-  <h3>3.2. Alternation</h3>
-
-  <p>
-    Vowels and consonants alternate throughout a word.
-    Names are excluded from this rule.
-  </p>
-
-  <p>
-    Every word begins with a vowel.
-  </p>
-
-  <h3>3.3. Names</h3>
-
-  <p>
-    Every name must begin and end with <code>e</code>.
-    The vowel <code>e</code> may not occur anywhere else
-    in a name; whenever it would otherwise occur inside
-    a name, it is replaced with <code>i</code>.
-  </p>
-
-  <p>
-    Proper names follow the same spelling rules and are
-    not capitalized at the beginning.
-  </p>
-
-  <p>
-    A syllable is the minimum unit of word construction.
-    Words may consist of one or multiple syllables.
-  </p>
-</section>
-
-<section id="vowels">
-  <h2>4. Semantic Functions of Vowels</h2>
-
-  <h3>4.1. Initial Vowels: Lexical Categories</h3>
-
-  <p>
-    The initial vowel of a word determines its lexical
-    category. Names begin with <code>e</code> and must also
-    end with <code>e</code>.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Initial Vowel</th>
-        <th>Lexical Category</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>a</td><td>Content words</td></tr>
-      <tr><td>e</td><td>Names</td></tr>
-      <tr><td>i</td><td>Function words</td></tr>
-      <tr><td>o</td><td>Emotive words</td></tr>
-      <tr><td>u</td><td>Numerals</td></tr>
-      <tr><td>y</td><td>Structural words</td></tr>
-    </tbody>
-  </table>
-
-  <h3>4.2. Medial Vowels: Semantic Roles</h3>
-
-  <p>
-    A vowel occurring after a consonant specifies the
-    semantic role of that immediately preceding consonant.
-    It does not determine the role of the entire word.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Vowel</th>
-        <th>Semantic Role</th>
-        <th>Scope</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>a</td>
-        <td>Subject, object, entity, or concept</td>
-        <td>Agents, patients, physical objects, and abstract concepts</td>
-      </tr>
-      <tr>
-        <td>e</td>
-        <td>Negation</td>
-        <td>Negative semantic orientation</td>
-      </tr>
-      <tr>
-        <td>i</td>
-        <td>Action or activity</td>
-        <td>Actions and activities</td>
-      </tr>
-      <tr>
-        <td>o</td>
-        <td>Place or time</td>
-        <td>Locations, environments, points in time, and duration</td>
-      </tr>
-      <tr>
-        <td>u</td>
-        <td>Attribute or feature</td>
-        <td>Size, color, shape, and other properties</td>
-      </tr>
-      <tr>
-        <td>y</td>
-        <td>Affirmation</td>
-        <td>Positive semantic orientation</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <div class="note">
-    Initial vowels and medial vowels have different
-    grammatical functions. The initial vowel classifies
-    the word, whereas medial vowels specify semantic
-    roles within its construction.
-  </div>
-
-  <h3>4.3. Numerals</h3>
-
-  <p>
-    The semantic rules governing medial vowels and consonants
-    do not apply to numerals.
-  </p>
-</section>
-
-<section id="consonants">
-  <h2>5. Semantic Functions of Consonants</h2>
-
-  <p>
-    Each consonant represents a fundamental semantic
-    concept. The following table defines the conceptual
-    domain assigned to each consonant.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Consonant</th>
-        <th>Semantic Concept</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>b</td><td>Existence</td></tr>
-      <tr><td>c</td><td>Change</td></tr>
-      <tr><td>ç</td><td>Fluid</td></tr>
-      <tr><td>d</td><td>Wave motion</td></tr>
-      <tr><td>f</td><td>Sensation</td></tr>
-      <tr><td>g</td><td>Generation</td></tr>
-      <tr><td>h</td><td>Disappearance</td></tr>
-      <tr><td>j</td><td>Movement</td></tr>
-      <tr><td>k</td><td>Force</td></tr>
-      <tr><td>l</td><td>Shape</td></tr>
-      <tr><td>m</td><td>Matter</td></tr>
-      <tr><td>n</td><td>Living organisms</td></tr>
-      <tr><td>ñ</td><td>Cause / Reason</td></tr>
-      <tr><td>p</td><td>Human beings</td></tr>
-      <tr><td>q</td><td>Thought</td></tr>
-      <tr><td>r</td><td>Relations</td></tr>
-      <tr><td>s</td><td>Space</td></tr>
-      <tr><td>ṣ</td><td>Time</td></tr>
-      <tr><td>t</td><td>Quantity</td></tr>
-      <tr><td>ṭ</td><td>Division or separation</td></tr>
-      <tr><td>v</td><td>Combination or joining</td></tr>
-      <tr><td>w</td><td>Nature</td></tr>
-      <tr><td>x</td><td>Society</td></tr>
-      <tr><td>z</td><td>Language</td></tr>
-      <tr><td>ẓ</td><td>Knowledge</td></tr>
-      <tr><td>þ</td><td>Properties or qualities</td></tr>
-      <tr><td>ð</td><td>Emotions</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<section id="stress">
-  <h2>6. Stress and Vowel Length</h2>
-
-  <p>
-    The penultimate vowel of a word is lengthened and
-    receives primary stress.
-  </p>
-
-  <ul>
-    <li>The relevant position is counted from the end of the word.</li>
-    <li>The second-to-last vowel is pronounced long.</li>
-    <li>Primary stress is placed on that same vowel.</li>
-  </ul>
-
-  <p>
-    This rule applies to the vowels of a word, rather
-    than to the second-to-last syllable as a whole.
-  </p>
-</section>
-
-<section id="syntax">
-  <h2>7. Sentence Structure</h2>
-
-  <h3>7.1. Basic Sentence Pattern</h3>
-
-  <p>
-    A sentence follows the general pattern:
-  </p>
-
-  <div class="formula">
-    Start Marker + Predicate + Arguments + End Marker
-  </div>
-
-  <h3>7.2. Predicate Position</h3>
-
-  <p>
-    The predicate immediately follows the start marker.
-    Arguments follow the predicate.
-  </p>
-
-  <h3>7.3. Arguments</h3>
-
-  <p>
-    The arguments required by a predicate cannot be
-    omitted. The number of required arguments depends
-    on the predicate.
-  </p>
-</section>
-
-<section id="markers">
-  <h2>8. Sentence Markers</h2>
-
-  <h3>8.1. Start Markers</h3>
-
-  <p>
-    A start marker consists of an apostrophe followed
-    by one or more vowels.
-  </p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Marker</th>
-        <th>Function</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td><code>'a</code></td><td>Declarative</td></tr>
-      <tr><td><code>'e</code></td><td>Negative</td></tr>
-      <tr><td><code>'i</code></td><td>Interrogative</td></tr>
-      <tr><td><code>'o</code></td><td>Imperative</td></tr>
-      <tr><td><code>'u</code></td><td>Exclamatory</td></tr>
-      <tr><td><code>'y</code></td><td>Independent word or vocative</td></tr>
-    </tbody>
-  </table>
-
-  <h3>8.2. Combined Functions</h3>
-
-  <p>
-    Multiple sentence functions may be combined in a
-    single start marker.
-  </p>
-
-  <p>
-    When combined, the vowels must follow this order:
-  </p>
-
-  <div class="formula">a → e → i → o → u → y</div>
-
-  <p>
-    For example, <code>'ei</code> represents a negative
-    interrogative sentence.
-  </p>
-
-  <h3>8.3. End Marker</h3>
-
-  <p>
-    A sentence ends with an apostrophe alone:
-  </p>
-
-  <div class="formula">'</div>
-</section>
-
-<section id="modification">
-  <h2>9. Modification</h2>
-
-  <h3>9.1. General Principle</h3>
-
-  <p>
-    When one content word modifies another, the function
-    word <code>iþu</code> is placed between them. The modified
-    content word comes first, followed by <code>iþu</code>,
-    and then the modifying content word.
-  </p>
-
-  <div class="formula">
-    Modified Content Word + iþu + Modifying Content Word
-  </div>
-
-  <p>
-    The word <code>iþu</code> is a function word that
-    explicitly marks the modification relationship and
-    separates the two content words.
-  </p>
-
-  <h3>9.2. Modification within Words</h3>
-
-  <p>
-    The same post-modifying principle applies within
-    individual words. A later semantic element modifies
-    the preceding element.
-  </p>
-
-  <h3>9.3. Compound Words</h3>
-
-  <p>
-    To form a compound word, the initial vowel is first
-    removed from each component word.
-  </p>
-
-  <p>
-    The remaining parts are then joined in the order
-    determined by the post-modifying structure.
-  </p>
-
-  <p>
-    An initial vowel is added to the beginning of the
-    resulting form to complete the compound word.
-  </p>
-</section>
-
-</main>
-
-<footer>
-  <p>Ezaþy Grammar</p>
-</footer>
+  <header>
+    <h1>Ezaþy</h1>
+    <p>An Engineered Language Based on Semantic Phonemes</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Introduction</h2>
+      <p>
+        Ezaþy is an engineered language based on a semantic phoneme system.
+        Each consonant represents a fundamental semantic concept, while
+        vowels determine lexical categories and specify semantic roles.
+      </p>
+      <p>
+        Its structure is designed around a systematic relationship between
+        sounds and meanings, allowing words to be constructed from
+        combinations of semantic elements.
+      </p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Semantic Consonants</h3>
+          <p>
+            Each of the 27 consonants represents a fundamental semantic concept.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Functional Vowels</h3>
+          <p>
+            Six vowels determine lexical categories and semantic roles.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Regular Word Structure</h3>
+          <p>
+            Words follow a consistent vowel-consonant pattern.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h3>Post-modification</h3>
+          <p>
+            Modifiers follow the elements they modify, including in compounds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Explore Ezaþy</h2>
+      <p>
+        Learn about the language's grammatical rules and vocabulary.
+      </p>
+
+      <div class="navigation">
+        <a href="grammar.html">Grammar</a>
+        <a href="dict.html">Dictionary</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Ezaþy
+  </footer>
 
 </body>
 </html>
