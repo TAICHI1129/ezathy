@@ -76,6 +76,45 @@
       text-decoration: underline;
     }
 
+    .site-nav {
+      background: transparent;
+      border: 0;
+      margin-top: 28px;
+      padding: 0;
+    }
+
+    .site-nav ul {
+      gap: 12px;
+    }
+
+    .site-nav a {
+      display: inline-block;
+      color: #d6e1eb;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      border-radius: 5px;
+      padding: 7px 18px;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .site-nav a:hover {
+      background: white;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .contents-nav {
+      background: var(--surface);
+    }
+
+    .contents-nav a {
+      color: var(--primary);
+    }
+
+    .contents-nav a:hover {
+      color: var(--accent);
+    }
+
     main {
       max-width: 900px;
       margin: 42px auto;
@@ -199,12 +238,16 @@
 <header>
   <h1>Ezaþy</h1>
   <p>Grammar</p>
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html">Main Page</a></li>
+      <li><a href="dict.html">Dictionary</a></li>
+    </ul>
+  </nav>
 </header>
 
-<nav>
+<nav class="contents-nav">
   <ul>
-    <li><a href="index.html">Main Page</a></li>
-    <li><a href="dict.html">Dictionary</a></li>
     <li><a href="#overview">Overview</a></li>
     <li><a href="#phonology">Phonology</a></li>
     <li><a href="#word-structure">Word Structure</a></li>
