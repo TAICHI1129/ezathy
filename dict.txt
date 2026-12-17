@@ -52,3 +52,6 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
+azata [x1] is [x2] word / word
+azataty [x1] is [x2] sentence / sentence
+yzataty quotation particle (enclose the quoted text in this word)
