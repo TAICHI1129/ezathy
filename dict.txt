@@ -35,6 +35,7 @@ ima Third person pro-argument (used only as an argument)
 ipa First person pro-argument (used only as an argument)
 ira Second person pro-argument (used only as an argument)
 isoba in, at, within
+o oh / ah / let me see
 uaa one
 uba two
 uca three
@@ -46,4 +47,3 @@ uha eight
 uia nine
 uja ten
 utagatyjaba hundred
-o oh / ah / let me see
