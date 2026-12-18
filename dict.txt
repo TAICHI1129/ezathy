@@ -43,15 +43,17 @@ ipa First person pro-argument (used only as an argument)
 ira Second person pro-argument (used only as an argument)
 isoba in, at, within
 o oh / ah / let me see
-uaa one
-uba two
-uca three
-uda four
-uea five
-ufa six
-uga seven
-uha eight
-uia nine
-uja ten
-utagatyjaba hundred
+uba one
+uca two
+uda three
+ufa four
+uga five
+uha six
+uja seven
+uka eight
+ula nine
+uma A
+una B
+upa ten
+utagatypaca hundred
 yzatuty quotation particle (enclose the quoted text in this word)
