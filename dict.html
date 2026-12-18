@@ -136,6 +136,37 @@ input:focus, select:focus {
     text-align: center;
 }
 
+    .site-nav {
+      background: transparent;
+      border: 0;
+      margin-top: 22px;
+      padding: 0;
+    }
+
+    .site-nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      list-style: none;
+    }
+
+    .site-nav a {
+      display: inline-block;
+      color: #d6e1eb;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      border-radius: 5px;
+      padding: 7px 18px;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .site-nav a:hover {
+      background: white;
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
 footer {
       text-align: center;
       padding: 25px 15px;
@@ -160,8 +191,14 @@ footer {
 <body>
 
 <header>
-    <h1>Ezaþy Dictionary</h1>
-    <p>English Dictionary</p>
+    <h1>Ezaþy</h1>
+    <p>Dictionary</p>
+    <nav class="site-nav">
+        <ul>
+            <li><a href="index.html">Main Page</a></li>
+            <li><a href="grammar.html">Grammar</a></li>
+        </ul>
+    </nav>
 </header>
 
 <main>
